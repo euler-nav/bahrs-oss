@@ -4,8 +4,8 @@ This repository contains software for the [EULER-NAV BAHRS](https://euler-nav.co
 
 ![EULER-NAV BAHRS](00_Documentation/img/BAHRS_main_image.jpg)
 
-The repository includes firmware for BAHRS hardware revisions 2 and 3, a PC replay tool, log evaluation and calibration scripts, configuration tools and software architecture documentation. The sensor fusion algorithm is supplied as precompiled libraries. Source code of the sensor fusion library is planned for publication
-mid December 2026.
+The repository includes firmware for BAHRS hardware revisions 2 and 3, a PC replay tool, log evaluation and calibration scripts, configuration tools and software architecture documentation. The sensor fusion algorithm is supplied as precompiled libraries. Source code of the sensor fusion library is available in the
+[BAHRS sensor fusion repository](https://github.com/euler-nav/bahrs-sensor-fusion). In future, the sensor fusion library will be integrated as git submodule.
 
 ## Get the repository
 
